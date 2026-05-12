@@ -1,0 +1,22 @@
+# OpenClaw workspace-specific
+.openclaw/
+memory/
+state/
+config/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Secrets
+.env
+*.key
+*.pem
